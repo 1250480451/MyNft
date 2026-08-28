@@ -1,0 +1,19 @@
+{
+    "[solidity]": {
+        "editor.formatOnSave": true
+    },
+    "solidity.formatter": "forge",
+    // ===== 下面是新增：关闭报错叮咚音效 =====
+    "accessibility.signals.lineHasError": {
+        "sound": "off",
+        "announcement": "off"
+    },
+    "accessibility.signals.lineHasWarning": {
+        "sound": "off",
+        "announcement": "off"
+    },
+    "accessibility.signals.terminalCommandFailed": {
+        "sound": "off",
+        "announcement": "off"
+    },
+}
